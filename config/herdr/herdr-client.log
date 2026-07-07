@@ -1,0 +1,40 @@
+2026-07-04T21:10:06.997998Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=315070
+2026-07-04T21:10:06.998039Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-04T21:10:07.159539Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-06T21:51:30.651144Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1033897
+2026-07-06T21:51:30.651380Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-06T21:51:30.888930Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-06T22:06:02.359502Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1040414
+2026-07-06T22:06:02.359594Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-06T22:06:02.478409Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-06T22:17:41.188236Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1045525
+2026-07-06T22:17:41.188607Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-06T22:17:41.375848Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-06T22:20:26.028042Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1046369
+2026-07-06T22:20:26.028111Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-06T22:20:26.071806Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-06T22:20:42.807514Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1046807
+2026-07-06T22:20:42.807590Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-06T22:20:42.883175Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-06T22:21:24.673639Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1046807
+2026-07-06T22:21:26.248635Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1047530
+2026-07-06T22:21:26.248723Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-06T22:21:26.439269Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-06T22:23:51.340124Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1047530
+2026-07-06T22:24:04.765950Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1055212
+2026-07-06T22:24:04.766020Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-06T22:24:04.881972Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-06T22:24:11.140242Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1055212
+2026-07-06T22:33:13.629814Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1058434
+2026-07-06T22:33:13.629917Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-06T22:33:13.710834Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-06T23:08:41.318561Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1067089
+2026-07-06T23:08:41.318834Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-06T23:08:41.497961Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-07T13:58:19.805610Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1240297
+2026-07-07T13:58:19.807086Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-07T13:58:19.905569Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-07T14:03:16.276518Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1242702
+2026-07-07T14:03:16.276623Z  INFO herdr::client: connecting to server path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-07T14:03:16.333106Z  INFO herdr::client: handshake succeeded version=14 encoding=SemanticFrame
+2026-07-07T14:03:37.999853Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1242702

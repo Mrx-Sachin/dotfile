@@ -1,0 +1,88 @@
+{
+  "version": 3,
+  "workspaces": [
+    {
+      "id": "wP",
+      "custom_name": null,
+      "identity_cwd": "/home/mrx/local/obsidian",
+      "public_pane_numbers": {
+        "36": 8,
+        "35": 7,
+        "40": 12,
+        "31": 3
+      },
+      "next_public_pane_number": 13,
+      "public_tab_numbers": [
+        3,
+        7,
+        8,
+        10
+      ],
+      "next_public_tab_number": 11,
+      "tabs": [
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 31
+          },
+          "panes": {
+            "31": {
+              "cwd": "/home/mrx/local/obsidian"
+            }
+          },
+          "zoomed": false,
+          "focused": 31,
+          "root_pane": 31
+        },
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 35
+          },
+          "panes": {
+            "35": {
+              "cwd": "/home/mrx/local/obsidian"
+            }
+          },
+          "zoomed": false,
+          "focused": 35,
+          "root_pane": 35
+        },
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 36
+          },
+          "panes": {
+            "36": {
+              "cwd": "/home/mrx/local/obsidian"
+            }
+          },
+          "zoomed": false,
+          "focused": 36,
+          "root_pane": 36
+        },
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 40
+          },
+          "panes": {
+            "40": {
+              "cwd": "/home/mrx/local/obsidian"
+            }
+          },
+          "zoomed": false,
+          "focused": 40,
+          "root_pane": 40
+        }
+      ],
+      "active_tab": 3
+    }
+  ],
+  "active": 0,
+  "selected": 0,
+  "sidebar_width": 26,
+  "sidebar_section_split": 0.5,
+  "collapsed_space_keys": []
+}

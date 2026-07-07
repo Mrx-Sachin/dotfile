@@ -1,0 +1,810 @@
+2026-07-04T21:10:06.948383Z  INFO herdr::api::server: api server listening path=/home/mrx/.config/herdr/herdr.sock
+2026-07-04T21:10:06.949014Z  INFO herdr::app: using pane scrollback configuration pane_scrollback_limit_bytes=10000000
+2026-07-04T21:10:06.978553Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-04T21:10:06.978655Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=1 rows=24 cols=80 scrollback_limit_bytes=10000000
+2026-07-04T21:10:06.979631Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=1 pid=315089
+2026-07-04T21:10:06.979797Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w1" pane_id=1
+2026-07-04T21:10:06.979802Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-04T21:10:06.979807Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-04T21:10:06.979811Z  INFO herdr::server::headless: created startup workspace cwd=/home/mrx/local/github/gnhf
+2026-07-04T21:10:06.979864Z  INFO herdr::server::headless: client protocol socket listening path=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-04T21:10:06.979881Z  INFO herdr::server::headless: herdr server started api_socket=/home/mrx/.config/herdr/herdr.sock client_socket=/home/mrx/.config/herdr/herdr-client.sock
+2026-07-04T21:10:06.979890Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="server" outcome="started" pid=315071
+2026-07-04T21:10:07.160061Z  INFO herdr::server::headless: client connected client_id=2 cols=110 rows=24 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-04T21:10:09.762730Z  INFO herdr::server::headless: client resize client_id=2 cols=191 rows=47 cell_width_px=0 cell_height_px=0
+2026-07-04T21:10:11.981821Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-04T21:10:32.201533Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-04T21:10:32.201611Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-04T21:10:33.105570Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-04T21:10:33.105629Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-04T21:10:38.107976Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-04T21:14:31.244626Z  INFO herdr::server::headless: client disconnected client_id=2
+2026-07-04T21:40:06.979807Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-04T22:10:06.980603Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-04T22:40:06.981620Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-04T23:10:06.983030Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-04T23:40:06.984627Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T00:10:06.985937Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T00:40:06.987180Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T01:10:06.988870Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T01:40:06.990310Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T02:10:06.991481Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T02:40:06.993378Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T03:10:06.994168Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T03:40:06.995424Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T04:10:06.997209Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T04:40:06.998954Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T05:10:06.999726Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T05:40:07.001640Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T06:10:07.002066Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T06:40:07.003061Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T07:10:07.004789Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T07:40:07.005374Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T08:10:07.006585Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T08:40:07.007843Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T09:10:07.009487Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T09:40:07.010230Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T10:10:07.011833Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T10:40:07.013914Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T11:10:07.015491Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T11:40:07.016889Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T12:10:07.018439Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T12:40:07.020008Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T13:10:07.021868Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T13:40:07.022926Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T14:10:07.025097Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T14:40:07.026361Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T15:10:07.027454Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T15:40:07.028126Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T16:10:07.029613Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T16:40:07.030948Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T17:10:07.031700Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T17:40:07.032993Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T18:10:07.033770Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T18:40:07.034970Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T19:10:07.037162Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T19:40:07.039122Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T20:10:07.040900Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T20:40:07.041497Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T21:10:07.042345Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T21:40:07.043885Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T22:10:07.046029Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T22:40:07.048235Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T23:10:07.049648Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-05T23:40:07.050261Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T00:10:07.052040Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T00:40:07.053284Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T01:10:07.054742Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T01:40:07.056835Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T02:10:07.057897Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T02:40:07.059916Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T03:10:07.060805Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T03:40:07.062586Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T04:10:07.063433Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T04:40:07.064752Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T05:10:07.067054Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T05:40:07.068892Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T06:10:07.070578Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T06:40:07.072099Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T07:10:07.073614Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T07:40:07.074675Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T08:10:07.076020Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T08:40:07.077329Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T09:10:07.078139Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T09:40:07.079521Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T10:10:07.080486Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T10:40:07.081685Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T11:10:07.082809Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T11:40:07.084953Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T12:10:07.086766Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T12:40:07.088556Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T13:10:07.088992Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T13:40:07.091295Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T14:10:07.092778Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T14:40:07.094964Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T15:10:07.096515Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T15:40:07.097370Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T16:10:07.098753Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T16:40:07.100648Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T17:10:07.101018Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T17:40:07.102326Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T18:10:07.103327Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T18:40:07.104654Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T19:10:07.105166Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T19:40:07.107323Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T20:10:07.108428Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T20:40:07.110048Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T21:10:07.112012Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T21:40:07.114085Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T21:51:30.889111Z  INFO herdr::server::headless: client connected client_id=4 cols=163 rows=43 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-06T21:54:37.886416Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=2 rows=42 cols=137 scrollback_limit_bytes=10000000
+2026-07-06T21:54:37.892635Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=2 pid=1034703
+2026-07-06T21:54:37.893066Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:54:37.893092Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2" pane_id=2
+2026-07-06T21:54:42.915866Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T21:54:44.501325Z  INFO herdr::pane: agent changed pane=2 previous_agent=None agent=Some(Claude) process=claude pgid=Some(1034923)
+2026-07-06T21:55:05.733032Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T21:55:10.734592Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T21:55:12.640864Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T21:55:17.193046Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T21:55:18.115568Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:55:21.806243Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T21:55:23.051644Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:55:27.372500Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T21:55:32.374888Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T21:56:29.314829Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:56:32.408185Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-06T21:56:32.408217Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:56:33.072251Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-06T21:56:33.072314Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:56:33.560661Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-06T21:56:33.560693Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:56:34.192225Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-06T21:56:34.192292Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:56:34.872152Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-06T21:56:34.872219Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:56:36.247820Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-06T21:56:36.247893Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:56:36.455196Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w1"
+2026-07-06T21:56:36.455261Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:56:38.558478Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T21:56:39.253760Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T21:56:44.255341Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T21:56:49.112875Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T21:56:54.115125Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T21:58:24.071382Z  INFO herdr::server::headless: client resize client_id=4 cols=170 rows=44 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:24.171554Z  INFO herdr::server::headless: client resize client_id=4 cols=215 rows=52 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:24.271942Z  INFO herdr::server::headless: client resize client_id=4 cols=219 rows=54 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:24.372217Z  INFO herdr::server::headless: client resize client_id=4 cols=220 rows=54 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:24.772854Z  INFO herdr::server::headless: client resize client_id=4 cols=221 rows=54 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:24.872963Z  INFO herdr::server::headless: client resize client_id=4 cols=227 rows=55 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:24.973206Z  INFO herdr::server::headless: client resize client_id=4 cols=237 rows=56 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:25.073229Z  INFO herdr::server::headless: client resize client_id=4 cols=245 rows=57 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:25.173363Z  INFO herdr::server::headless: client resize client_id=4 cols=252 rows=57 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:25.273736Z  INFO herdr::server::headless: client resize client_id=4 cols=254 rows=58 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:25.373614Z  INFO herdr::server::headless: client resize client_id=4 cols=258 rows=58 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:25.473735Z  INFO herdr::server::headless: client resize client_id=4 cols=264 rows=58 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:25.573851Z  INFO herdr::server::headless: client resize client_id=4 cols=272 rows=57 cell_width_px=0 cell_height_px=0
+2026-07-06T21:58:25.674173Z  INFO herdr::server::headless: client resize client_id=4 cols=273 rows=57 cell_width_px=0 cell_height_px=0
+2026-07-06T22:00:04.004679Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=3 rows=28 cols=123 scrollback_limit_bytes=10000000
+2026-07-06T22:00:04.006375Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=3 pid=1036876
+2026-07-06T22:00:09.008510Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:00:10.903366Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:00:15.904903Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:00:16.845609Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:00:21.402049Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=4 rows=14 cols=123 scrollback_limit_bytes=10000000
+2026-07-06T22:00:21.404622Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=4 pid=1037078
+2026-07-06T22:00:26.406442Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:00:31.863770Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:00:34.442842Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:00:36.131140Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:00:41.132834Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:00:41.382514Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:00:43.735120Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:00:48.194086Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:00:53.196120Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:00:56.026415Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:00:59.723518Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:01:01.147709Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:01:06.149978Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:01:46.601158Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:01:47.614651Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:01:49.981487Z  INFO herdr::pane::osc: restored host terminal default colors after transient override pane=1 owner_pgid=316899
+2026-07-06T22:01:52.616592Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:01:57.761126Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T22:02:02.763837Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:02:06.235242Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:02:10.911631Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T22:02:11.829903Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:02:13.317132Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:02:14.094796Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:02:14.493710Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:02:14.828033Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:02:15.118858Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:02:15.433334Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:02:15.844355Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:02:20.849763Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:03:15.390661Z  INFO herdr::server::headless: client resize client_id=4 cols=273 rows=59 cell_width_px=0 cell_height_px=0
+2026-07-06T22:03:15.490666Z  INFO herdr::server::headless: client resize client_id=4 cols=273 rows=60 cell_width_px=0 cell_height_px=0
+2026-07-06T22:03:19.069006Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=3 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:03:19.084672Z  INFO herdr::pane: pane session terminated pane=3 pid=1036876 signal=Hangup
+2026-07-06T22:03:19.972843Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=4 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:03:19.985613Z  INFO herdr::pane: pane session terminated pane=4 pid=1037078 signal=Hangup
+2026-07-06T22:03:24.803509Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t2"
+2026-07-06T22:03:27.544221Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w1" tab_id="w1:t1"
+2026-07-06T22:03:32.546009Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:05:13.070528Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=1 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:05:13.076391Z  INFO herdr::pane: pane session terminated pane=1 pid=315089 signal=Hangup
+2026-07-06T22:05:16.988431Z  INFO herdr::pane::osc: restored host terminal default colors after transient override pane=2 owner_pgid=1034923
+2026-07-06T22:05:17.303013Z  INFO herdr::pane: agent changed pane=2 previous_agent=Some(Claude) agent=None pgid=Some(1034703)
+2026-07-06T22:05:18.079051Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:05:18.287494Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=2 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:05:18.295343Z  INFO herdr::pane: pane session terminated pane=2 pid=1034703 signal=Hangup
+2026-07-06T22:05:18.295537Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=5 rows=59 cols=247 scrollback_limit_bytes=10000000
+2026-07-06T22:05:18.297858Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=5 pid=1038452
+2026-07-06T22:05:18.298091Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w2" pane_id=5
+2026-07-06T22:05:18.298100Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w2"
+2026-07-06T22:05:18.298109Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w2" tab_id="w2:t1"
+2026-07-06T22:05:20.236324Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=5 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:05:20.246016Z  INFO herdr::pane: pane session terminated pane=5 pid=1038452 signal=Hangup
+2026-07-06T22:05:20.246376Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=6 rows=59 cols=247 scrollback_limit_bytes=10000000
+2026-07-06T22:05:20.249809Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=6 pid=1038651
+2026-07-06T22:05:20.250241Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w3" pane_id=6
+2026-07-06T22:05:20.250253Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w3"
+2026-07-06T22:05:20.250273Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w3" tab_id="w3:t1"
+2026-07-06T22:05:21.354171Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=6 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:05:21.362163Z  INFO herdr::pane: pane session terminated pane=6 pid=1038651 signal=Hangup
+2026-07-06T22:05:21.362361Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=7 rows=59 cols=247 scrollback_limit_bytes=10000000
+2026-07-06T22:05:21.364869Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=7 pid=1038813
+2026-07-06T22:05:21.365120Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w4" pane_id=7
+2026-07-06T22:05:21.365126Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w4"
+2026-07-06T22:05:21.365138Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w4" tab_id="w4:t1"
+2026-07-06T22:05:23.454668Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=7 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:05:23.464685Z  INFO herdr::pane: pane session terminated pane=7 pid=1038813 signal=Hangup
+2026-07-06T22:05:23.465502Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=8 rows=59 cols=247 scrollback_limit_bytes=10000000
+2026-07-06T22:05:23.467994Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=8 pid=1038970
+2026-07-06T22:05:23.468266Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w5" pane_id=8
+2026-07-06T22:05:23.468276Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w5"
+2026-07-06T22:05:23.468289Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w5" tab_id="w5:t1"
+2026-07-06T22:05:28.469996Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:05:36.684815Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=8 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:05:36.691188Z  INFO herdr::pane: pane session terminated pane=8 pid=1038970 signal=Hangup
+2026-07-06T22:05:36.691739Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=9 rows=59 cols=247 scrollback_limit_bytes=10000000
+2026-07-06T22:05:36.693657Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=9 pid=1039238
+2026-07-06T22:05:36.693906Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w6" pane_id=9
+2026-07-06T22:05:36.694091Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w6"
+2026-07-06T22:05:36.694108Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w6" tab_id="w6:t1"
+2026-07-06T22:05:37.763471Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=9 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:05:37.771431Z  INFO herdr::pane: pane session terminated pane=9 pid=1039238 signal=Hangup
+2026-07-06T22:05:37.771675Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=10 rows=59 cols=247 scrollback_limit_bytes=10000000
+2026-07-06T22:05:37.773926Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=10 pid=1039406
+2026-07-06T22:05:37.774217Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w7" pane_id=10
+2026-07-06T22:05:37.774223Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w7"
+2026-07-06T22:05:37.774240Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w7" tab_id="w7:t1"
+2026-07-06T22:05:38.447228Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=10 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:05:38.457920Z  INFO herdr::pane: pane session terminated pane=10 pid=1039406 signal=Hangup
+2026-07-06T22:05:38.458321Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=11 rows=59 cols=247 scrollback_limit_bytes=10000000
+2026-07-06T22:05:38.459817Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=11 pid=1039603
+2026-07-06T22:05:38.460016Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w8" pane_id=11
+2026-07-06T22:05:38.460022Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w8"
+2026-07-06T22:05:38.460039Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w8" tab_id="w8:t1"
+2026-07-06T22:05:38.895723Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=11 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:05:38.906149Z  INFO herdr::pane: pane session terminated pane=11 pid=1039603 signal=Hangup
+2026-07-06T22:05:38.906636Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=12 rows=59 cols=247 scrollback_limit_bytes=10000000
+2026-07-06T22:05:38.908568Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=12 pid=1039769
+2026-07-06T22:05:38.908789Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="w9" pane_id=12
+2026-07-06T22:05:38.908798Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="w9"
+2026-07-06T22:05:38.908822Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="w9" tab_id="w9:t1"
+2026-07-06T22:05:42.863602Z  INFO herdr::server::headless: client disconnected client_id=4
+2026-07-06T22:05:43.910734Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:06:02.478619Z  INFO herdr::server::headless: client connected client_id=6 cols=83 rows=38 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-06T22:06:07.288569Z  INFO herdr::server::headless: client resize client_id=6 cols=84 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:07.388515Z  INFO herdr::server::headless: client resize client_id=6 cols=86 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:07.488635Z  INFO herdr::server::headless: client resize client_id=6 cols=90 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:07.588807Z  INFO herdr::server::headless: client resize client_id=6 cols=92 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:07.688999Z  INFO herdr::server::headless: client resize client_id=6 cols=94 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:07.789195Z  INFO herdr::server::headless: client resize client_id=6 cols=99 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:07.889155Z  INFO herdr::server::headless: client resize client_id=6 cols=104 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:07.989346Z  INFO herdr::server::headless: client resize client_id=6 cols=108 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.089645Z  INFO herdr::server::headless: client resize client_id=6 cols=109 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.189776Z  INFO herdr::server::headless: client resize client_id=6 cols=110 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.289831Z  INFO herdr::server::headless: client resize client_id=6 cols=115 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.390057Z  INFO herdr::server::headless: client resize client_id=6 cols=117 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.490128Z  INFO herdr::server::headless: client resize client_id=6 cols=119 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.590284Z  INFO herdr::server::headless: client resize client_id=6 cols=120 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.690366Z  INFO herdr::server::headless: client resize client_id=6 cols=121 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.790540Z  INFO herdr::server::headless: client resize client_id=6 cols=122 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.890770Z  INFO herdr::server::headless: client resize client_id=6 cols=125 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:08.990897Z  INFO herdr::server::headless: client resize client_id=6 cols=126 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:09.391583Z  INFO herdr::server::headless: client resize client_id=6 cols=127 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:09.491708Z  INFO herdr::server::headless: client resize client_id=6 cols=128 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:15.500348Z  INFO herdr::server::headless: client resize client_id=6 cols=129 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:15.600482Z  INFO herdr::server::headless: client resize client_id=6 cols=130 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:15.900704Z  INFO herdr::server::headless: client resize client_id=6 cols=131 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:16.000999Z  INFO herdr::server::headless: client resize client_id=6 cols=130 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:16.101053Z  INFO herdr::server::headless: client resize client_id=6 cols=129 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:16.601877Z  INFO herdr::server::headless: client resize client_id=6 cols=131 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:16.701856Z  INFO herdr::server::headless: client resize client_id=6 cols=135 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:16.802178Z  INFO herdr::server::headless: client resize client_id=6 cols=140 rows=38 cell_width_px=0 cell_height_px=0
+2026-07-06T22:06:27.248283Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=12 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:06:27.249803Z  INFO herdr::pane: pane session terminated pane=12 pid=1039769 signal=Hangup
+2026-07-06T22:06:27.250349Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=13 rows=37 cols=114 scrollback_limit_bytes=10000000
+2026-07-06T22:06:27.252528Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=13 pid=1040492
+2026-07-06T22:06:27.252842Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wA" pane_id=13
+2026-07-06T22:06:27.252853Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wA"
+2026-07-06T22:06:27.252887Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wA" tab_id="wA:t1"
+2026-07-06T22:06:28.680358Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=13 status="ExitStatus { code: 130, signal: None }"
+2026-07-06T22:06:28.684554Z  INFO herdr::pane: pane session terminated pane=13 pid=1040492 signal=Hangup
+2026-07-06T22:06:28.684747Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=14 rows=37 cols=114 scrollback_limit_bytes=10000000
+2026-07-06T22:06:28.687351Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=14 pid=1040690
+2026-07-06T22:06:28.687740Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wB" pane_id=14
+2026-07-06T22:06:28.687751Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wB"
+2026-07-06T22:06:28.687766Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wB" tab_id="wB:t1"
+2026-07-06T22:06:29.227914Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=14 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:06:29.229987Z  INFO herdr::pane: pane session terminated pane=14 pid=1040690 signal=Hangup
+2026-07-06T22:06:29.230195Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=15 rows=37 cols=114 scrollback_limit_bytes=10000000
+2026-07-06T22:06:29.234158Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=15 pid=1040856
+2026-07-06T22:06:29.234880Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wC" pane_id=15
+2026-07-06T22:06:29.234926Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wC"
+2026-07-06T22:06:29.234948Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wC" tab_id="wC:t1"
+2026-07-06T22:06:30.042234Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=15 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:06:30.042890Z  INFO herdr::pane: pane session terminated pane=15 pid=1040856 signal=Hangup
+2026-07-06T22:06:30.043442Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=16 rows=37 cols=114 scrollback_limit_bytes=10000000
+2026-07-06T22:06:30.045315Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=16 pid=1041035
+2026-07-06T22:06:30.045636Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wD" pane_id=16
+2026-07-06T22:06:30.045652Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wD"
+2026-07-06T22:06:30.045681Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wD" tab_id="wD:t1"
+2026-07-06T22:06:35.047561Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:07:11.534061Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=17 rows=18 cols=57 scrollback_limit_bytes=10000000
+2026-07-06T22:07:11.536730Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=17 pid=1041385
+2026-07-06T22:07:16.279482Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=18 rows=18 cols=28 scrollback_limit_bytes=10000000
+2026-07-06T22:07:16.282311Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=18 pid=1041608
+2026-07-06T22:07:18.207979Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=18 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:07:18.210496Z  INFO herdr::pane: pane session terminated pane=18 pid=1041608 signal=Hangup
+2026-07-06T22:07:18.636660Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=17 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:07:18.638685Z  INFO herdr::pane: pane session terminated pane=17 pid=1041385 signal=Hangup
+2026-07-06T22:07:21.325892Z  INFO herdr::pane::osc: restored host terminal default colors after transient override pane=16 owner_pgid=1041233
+2026-07-06T22:07:23.641265Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:07:24.024632Z  INFO herdr::server::headless: client disconnected client_id=6
+2026-07-06T22:10:07.115273Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T22:17:41.376040Z  INFO herdr::server::headless: client connected client_id=8 cols=83 rows=28 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-06T22:18:12.097357Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T22:18:13.080717Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T22:18:14.488885Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T22:18:19.110513Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T22:18:31.005670Z  INFO herdr::server::headless: client disconnected client_id=8
+2026-07-06T22:20:26.071884Z  INFO herdr::server::headless: client connected client_id=10 cols=83 rows=28 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-06T22:20:38.094653Z  INFO herdr::server::headless: client disconnected client_id=10
+2026-07-06T22:20:42.883276Z  INFO herdr::server::headless: client connected client_id=12 cols=83 rows=28 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-06T22:20:49.782349Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=19 rows=27 cols=57 scrollback_limit_bytes=10000000
+2026-07-06T22:20:49.784676Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=19 pid=1046840
+2026-07-06T22:20:49.785046Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wD" tab_id="wD:t2"
+2026-07-06T22:20:49.785072Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wD" tab_id="wD:t2" pane_id=19
+2026-07-06T22:20:51.575049Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wD" tab_id="wD:t1"
+2026-07-06T22:20:54.006770Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wD" tab_id="wD:t1"
+2026-07-06T22:20:54.006810Z  INFO herdr::logging: tab closed event="tab.close" subsystem="tab" outcome="ok" workspace_id="wD" tab_id="wD:t1"
+2026-07-06T22:20:57.831721Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=19 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:20:57.835374Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=16 status="ExitStatus { code: 1, signal: Some(\"Hangup\") }"
+2026-07-06T22:20:57.842481Z  INFO herdr::pane: pane session terminated pane=16 pid=1041035 signal=Hangup
+2026-07-06T22:20:57.843110Z  INFO herdr::pane: pane session terminated pane=19 pid=1046840 signal=Hangup
+2026-07-06T22:20:57.843167Z  WARN herdr::app::actions: PaneDied for unknown pane pane=16
+2026-07-06T22:20:57.843317Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=20 rows=27 cols=57 scrollback_limit_bytes=10000000
+2026-07-06T22:20:57.845639Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=20 pid=1047061
+2026-07-06T22:20:57.845991Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wE" pane_id=20
+2026-07-06T22:20:57.846000Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wE"
+2026-07-06T22:20:57.846015Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wE" tab_id="wE:t1"
+2026-07-06T22:20:58.828334Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=20 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:20:58.828648Z  INFO herdr::pane: pane session terminated pane=20 pid=1047061 signal=Hangup
+2026-07-06T22:20:58.828823Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=21 rows=27 cols=57 scrollback_limit_bytes=10000000
+2026-07-06T22:20:58.830891Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=21 pid=1047231
+2026-07-06T22:20:58.831166Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wF" pane_id=21
+2026-07-06T22:20:58.831177Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wF"
+2026-07-06T22:20:58.831200Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wF" tab_id="wF:t1"
+2026-07-06T22:21:03.832683Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:21:24.672976Z  INFO herdr::server::headless: client detach requested via keybind client_id=12
+2026-07-06T22:21:24.677284Z  INFO herdr::server::headless: client disconnected client_id=12
+2026-07-06T22:21:26.439408Z  INFO herdr::server::headless: client connected client_id=14 cols=83 rows=28 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-06T22:21:36.828676Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wF" tab_id="wF:t1"
+2026-07-06T22:21:40.971263Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wF" tab_id="wF:t1"
+2026-07-06T22:21:40.971345Z  INFO herdr::logging: workspace closed event="workspace.close" subsystem="workspace" outcome="ok" workspace_id="wF"
+2026-07-06T22:21:40.971625Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=22 rows=27 cols=57 scrollback_limit_bytes=10000000
+2026-07-06T22:21:40.974483Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=22 pid=1047594
+2026-07-06T22:21:40.974911Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wG" pane_id=22
+2026-07-06T22:21:40.974922Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wG"
+2026-07-06T22:21:40.974941Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wG" tab_id="wG:t1"
+2026-07-06T22:21:41.541047Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=21 status="ExitStatus { code: 1, signal: Some(\"Hangup\") }"
+2026-07-06T22:21:41.549530Z  INFO herdr::pane: pane session terminated pane=21 pid=1047231 signal=Hangup
+2026-07-06T22:21:41.549815Z  WARN herdr::app::actions: PaneDied for unknown pane pane=21
+2026-07-06T22:21:42.865258Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wG" tab_id="wG:t1"
+2026-07-06T22:21:42.865321Z  INFO herdr::logging: workspace closed event="workspace.close" subsystem="workspace" outcome="ok" workspace_id="wG"
+2026-07-06T22:21:42.865555Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=23 rows=27 cols=57 scrollback_limit_bytes=10000000
+2026-07-06T22:21:42.868168Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=23 pid=1047793
+2026-07-06T22:21:42.868572Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wH" pane_id=23
+2026-07-06T22:21:42.868584Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wH"
+2026-07-06T22:21:42.868598Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wH" tab_id="wH:t1"
+2026-07-06T22:21:43.437900Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=22 status="ExitStatus { code: 1, signal: Some(\"Hangup\") }"
+2026-07-06T22:21:43.443754Z  INFO herdr::pane: pane session terminated pane=22 pid=1047594 signal=Hangup
+2026-07-06T22:21:43.443901Z  WARN herdr::app::actions: PaneDied for unknown pane pane=22
+2026-07-06T22:21:47.873001Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:22:32.154146Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=32 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:32.254338Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=35 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:32.554931Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=36 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:32.855190Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=37 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:33.155568Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=39 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:33.255887Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=41 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:33.356056Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=42 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:33.456335Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=43 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:33.556428Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=45 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:33.656688Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=46 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:33.756805Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=48 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:33.856941Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=49 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:34.057229Z  INFO herdr::server::headless: client resize client_id=14 cols=83 rows=52 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:38.464977Z  INFO herdr::server::headless: client resize client_id=14 cols=90 rows=53 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:38.565314Z  INFO herdr::server::headless: client resize client_id=14 cols=129 rows=57 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:38.665348Z  INFO herdr::server::headless: client resize client_id=14 cols=146 rows=58 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:38.765761Z  INFO herdr::server::headless: client resize client_id=14 cols=153 rows=58 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:38.865644Z  INFO herdr::server::headless: client resize client_id=14 cols=168 rows=59 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:38.965766Z  INFO herdr::server::headless: client resize client_id=14 cols=193 rows=61 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:39.065945Z  INFO herdr::server::headless: client resize client_id=14 cols=197 rows=61 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:39.166022Z  INFO herdr::server::headless: client resize client_id=14 cols=198 rows=62 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:39.266161Z  INFO herdr::server::headless: client resize client_id=14 cols=200 rows=62 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:39.466382Z  INFO herdr::server::headless: client resize client_id=14 cols=199 rows=62 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:39.566567Z  INFO herdr::server::headless: client resize client_id=14 cols=195 rows=61 cell_width_px=0 cell_height_px=0
+2026-07-06T22:22:39.666697Z  INFO herdr::server::headless: client resize client_id=14 cols=193 rows=61 cell_width_px=0 cell_height_px=0
+2026-07-06T22:23:47.365537Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=23 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:23:47.370870Z  INFO herdr::pane: pane session terminated pane=23 pid=1047793 signal=Hangup
+2026-07-06T22:23:47.371459Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=24 rows=60 cols=167 scrollback_limit_bytes=10000000
+2026-07-06T22:23:47.374241Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=24 pid=1054603
+2026-07-06T22:23:47.374781Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wJ" pane_id=24
+2026-07-06T22:23:47.374811Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wJ"
+2026-07-06T22:23:47.374833Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wJ" tab_id="wJ:t1"
+2026-07-06T22:23:51.339097Z  INFO herdr::server::headless: client detach requested via keybind client_id=14
+2026-07-06T22:23:51.353781Z  INFO herdr::server::headless: client disconnected client_id=14
+2026-07-06T22:23:52.388955Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:24:04.882072Z  INFO herdr::server::headless: client connected client_id=16 cols=83 rows=28 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-06T22:24:07.788816Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=24 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:24:07.789111Z  INFO herdr::pane: pane session terminated pane=24 pid=1054603 signal=Hangup
+2026-07-06T22:24:07.789554Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=25 rows=27 cols=57 scrollback_limit_bytes=10000000
+2026-07-06T22:24:07.791699Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=25 pid=1055226
+2026-07-06T22:24:07.792171Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wK" pane_id=25
+2026-07-06T22:24:07.792192Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wK"
+2026-07-06T22:24:07.792216Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wK" tab_id="wK:t1"
+2026-07-06T22:24:11.139579Z  INFO herdr::server::headless: client detach requested via keybind client_id=16
+2026-07-06T22:24:11.141114Z  INFO herdr::server::headless: client disconnected client_id=16
+2026-07-06T22:24:12.793634Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:33:13.710866Z  INFO herdr::server::headless: client connected client_id=18 cols=83 rows=28 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-06T22:33:21.620656Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=29 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:22.421607Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=31 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:22.521888Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=32 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:22.621978Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=33 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:22.723439Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=37 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:22.822129Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=41 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:22.922262Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=42 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:23.022584Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=43 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:26.828532Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=42 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:26.928601Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=41 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:27.128870Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=40 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:27.429146Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=42 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:27.529305Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=44 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:27.629358Z  INFO herdr::server::headless: client resize client_id=18 cols=83 rows=45 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:30.533284Z  INFO herdr::server::headless: client resize client_id=18 cols=84 rows=45 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:30.633542Z  INFO herdr::server::headless: client resize client_id=18 cols=97 rows=44 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:30.733707Z  INFO herdr::server::headless: client resize client_id=18 cols=107 rows=44 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:30.834004Z  INFO herdr::server::headless: client resize client_id=18 cols=114 rows=45 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:31.034350Z  INFO herdr::server::headless: client resize client_id=18 cols=115 rows=45 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:31.134358Z  INFO herdr::server::headless: client resize client_id=18 cols=116 rows=44 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:31.234480Z  INFO herdr::server::headless: client resize client_id=18 cols=117 rows=44 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:31.336898Z  INFO herdr::server::headless: client resize client_id=18 cols=125 rows=44 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:31.436988Z  INFO herdr::server::headless: client resize client_id=18 cols=128 rows=44 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:31.637147Z  INFO herdr::server::headless: client resize client_id=18 cols=130 rows=45 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:31.737293Z  INFO herdr::server::headless: client resize client_id=18 cols=136 rows=46 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:31.837423Z  INFO herdr::server::headless: client resize client_id=18 cols=137 rows=46 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:32.037759Z  INFO herdr::server::headless: client resize client_id=18 cols=155 rows=46 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:32.138105Z  INFO herdr::server::headless: client resize client_id=18 cols=156 rows=46 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:32.338274Z  INFO herdr::server::headless: client resize client_id=18 cols=162 rows=46 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:32.438544Z  INFO herdr::server::headless: client resize client_id=18 cols=169 rows=46 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:32.538456Z  INFO herdr::server::headless: client resize client_id=18 cols=171 rows=46 cell_width_px=0 cell_height_px=0
+2026-07-06T22:33:44.505333Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=26 rows=45 cols=145 scrollback_limit_bytes=10000000
+2026-07-06T22:33:44.508702Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=26 pid=1058594
+2026-07-06T22:33:44.509380Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wK" tab_id="wK:t2"
+2026-07-06T22:33:44.509469Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wK" tab_id="wK:t2" pane_id=26
+2026-07-06T22:33:48.310258Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=26 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:33:48.315079Z  INFO herdr::pane: pane session terminated pane=26 pid=1058594 signal=Hangup
+2026-07-06T22:33:49.404690Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=25 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:33:49.410447Z  INFO herdr::pane: pane session terminated pane=25 pid=1055226 signal=Hangup
+2026-07-06T22:33:49.411147Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=27 rows=45 cols=145 scrollback_limit_bytes=10000000
+2026-07-06T22:33:49.413637Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=27 pid=1058807
+2026-07-06T22:33:49.414047Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wM" pane_id=27
+2026-07-06T22:33:49.414060Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wM"
+2026-07-06T22:33:49.414082Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wM" tab_id="wM:t1"
+2026-07-06T22:33:50.488440Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=27 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:33:50.493604Z  INFO herdr::pane: pane session terminated pane=27 pid=1058807 signal=Hangup
+2026-07-06T22:33:50.494177Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=28 rows=45 cols=145 scrollback_limit_bytes=10000000
+2026-07-06T22:33:50.497108Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=28 pid=1058977
+2026-07-06T22:33:50.497460Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wN" pane_id=28
+2026-07-06T22:33:50.497473Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wN"
+2026-07-06T22:33:50.497494Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wN" tab_id="wN:t1"
+2026-07-06T22:33:51.354742Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=28 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T22:33:51.361558Z  INFO herdr::pane: pane session terminated pane=28 pid=1058977 signal=Hangup
+2026-07-06T22:33:51.362073Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=29 rows=45 cols=145 scrollback_limit_bytes=10000000
+2026-07-06T22:33:51.364051Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=29 pid=1059171
+2026-07-06T22:33:51.364313Z  INFO herdr::logging: workspace created event="workspace.create" subsystem="workspace" outcome="ok" workspace_id="wP" pane_id=29
+2026-07-06T22:33:51.364325Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wP"
+2026-07-06T22:33:51.364350Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t1"
+2026-07-06T22:33:56.365226Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:34:17.604524Z  INFO herdr::pane: agent changed pane=29 previous_agent=None agent=Some(Claude) process=claude pgid=Some(1059438)
+2026-07-06T22:40:07.116249Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T22:43:20.239105Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=30 rows=45 cols=145 scrollback_limit_bytes=10000000
+2026-07-06T22:43:20.242247Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=30 pid=1061035
+2026-07-06T22:43:20.242794Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t2"
+2026-07-06T22:43:20.242818Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t2" pane_id=30
+2026-07-06T22:43:25.258943Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T22:43:51.440120Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T22:44:40.811974Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T22:44:42.061724Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T23:07:43.195778Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=31 rows=45 cols=145 scrollback_limit_bytes=10000000
+2026-07-06T23:07:43.202640Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=31 pid=1066313
+2026-07-06T23:07:43.203249Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-06T23:07:43.203271Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3" pane_id=31
+2026-07-06T23:07:44.489221Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t2"
+2026-07-06T23:07:46.594640Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=30 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T23:07:46.598504Z  INFO herdr::pane: pane session terminated pane=30 pid=1061035 signal=Hangup
+2026-07-06T23:07:51.601058Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:07:53.459915Z  INFO herdr::pane::osc: restored host terminal default colors after transient override pane=29 owner_pgid=1059438
+2026-07-06T23:07:53.779248Z  INFO herdr::pane: agent changed pane=29 previous_agent=Some(Claude) agent=None pgid=Some(1059171)
+2026-07-06T23:07:54.004516Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=29 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T23:07:54.005604Z  INFO herdr::pane: pane session terminated pane=29 pid=1059171 signal=Hangup
+2026-07-06T23:07:59.007542Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:08:34.051826Z  INFO herdr::server::headless: client disconnected client_id=18
+2026-07-06T23:08:41.498097Z  INFO herdr::server::headless: client connected client_id=20 cols=83 rows=28 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-06T23:10:07.117297Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-06T23:13:16.473477Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:13:33.729994Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:14:33.399467Z  INFO herdr::server::headless: client resize client_id=20 cols=84 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:33.499415Z  INFO herdr::server::headless: client resize client_id=20 cols=95 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:33.599753Z  INFO herdr::server::headless: client resize client_id=20 cols=102 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:33.699821Z  INFO herdr::server::headless: client resize client_id=20 cols=105 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:33.800023Z  INFO herdr::server::headless: client resize client_id=20 cols=108 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:33.899917Z  INFO herdr::server::headless: client resize client_id=20 cols=115 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.000316Z  INFO herdr::server::headless: client resize client_id=20 cols=116 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.100458Z  INFO herdr::server::headless: client resize client_id=20 cols=128 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.200494Z  INFO herdr::server::headless: client resize client_id=20 cols=145 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.300711Z  INFO herdr::server::headless: client resize client_id=20 cols=167 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.400845Z  INFO herdr::server::headless: client resize client_id=20 cols=168 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.500868Z  INFO herdr::server::headless: client resize client_id=20 cols=173 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.601002Z  INFO herdr::server::headless: client resize client_id=20 cols=181 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.701104Z  INFO herdr::server::headless: client resize client_id=20 cols=186 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.801146Z  INFO herdr::server::headless: client resize client_id=20 cols=190 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:34.901457Z  INFO herdr::server::headless: client resize client_id=20 cols=191 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:40.914455Z  INFO herdr::server::headless: client resize client_id=20 cols=192 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:41.014696Z  INFO herdr::server::headless: client resize client_id=20 cols=201 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:41.615981Z  INFO herdr::server::headless: client resize client_id=20 cols=189 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:41.716332Z  INFO herdr::server::headless: client resize client_id=20 cols=160 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:41.816329Z  INFO herdr::server::headless: client resize client_id=20 cols=158 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:41.916341Z  INFO herdr::server::headless: client resize client_id=20 cols=153 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:42.317350Z  INFO herdr::server::headless: client resize client_id=20 cols=152 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:42.417496Z  INFO herdr::server::headless: client resize client_id=20 cols=145 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:42.517994Z  INFO herdr::server::headless: client resize client_id=20 cols=144 rows=28 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:51.239542Z  INFO herdr::server::headless: client resize client_id=20 cols=144 rows=29 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:51.339668Z  INFO herdr::server::headless: client resize client_id=20 cols=144 rows=30 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:51.640300Z  INFO herdr::server::headless: client resize client_id=20 cols=144 rows=31 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:51.740493Z  INFO herdr::server::headless: client resize client_id=20 cols=144 rows=35 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:51.840519Z  INFO herdr::server::headless: client resize client_id=20 cols=144 rows=41 cell_width_px=0 cell_height_px=0
+2026-07-06T23:14:51.940901Z  INFO herdr::server::headless: client resize client_id=20 cols=144 rows=48 cell_width_px=0 cell_height_px=0
+2026-07-06T23:15:05.003255Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:15:13.447472Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:15:32.733937Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T23:17:17.046966Z  INFO herdr::pane: agent changed pane=31 previous_agent=None agent=Some(Claude) process=claude pgid=Some(1068881)
+2026-07-06T23:20:08.646287Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=32 rows=47 cols=118 scrollback_limit_bytes=10000000
+2026-07-06T23:20:08.649726Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=32 pid=1069768
+2026-07-06T23:20:08.650291Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t4"
+2026-07-06T23:20:08.650336Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t4" pane_id=32
+2026-07-06T23:20:13.666794Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:20:33.179485Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:20:35.136909Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T23:20:41.003625Z  INFO herdr::pane: agent changed pane=32 previous_agent=None agent=Some(Claude) process=claude pgid=Some(1070122)
+2026-07-06T23:20:46.766593Z  INFO herdr::pane: agent changed pane=32 previous_agent=Some(Claude) agent=None pgid=Some(1069768)
+2026-07-06T23:20:51.412111Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:20:53.403813Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:20:54.793343Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T23:25:31.957074Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t4"
+2026-07-06T23:25:32.613525Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t4"
+2026-07-06T23:25:34.196501Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t4"
+2026-07-06T23:25:38.681486Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=33 rows=47 cols=118 scrollback_limit_bytes=10000000
+2026-07-06T23:25:38.684637Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=33 pid=1071233
+2026-07-06T23:25:38.685152Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t5"
+2026-07-06T23:25:38.685188Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t5" pane_id=33
+2026-07-06T23:25:39.244618Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=32 status="ExitStatus { code: 1, signal: Some(\"Hangup\") }"
+2026-07-06T23:25:39.248154Z  INFO herdr::pane: pane session terminated pane=32 pid=1069768 signal=Hangup
+2026-07-06T23:25:39.248450Z  WARN herdr::app::actions: PaneDied for unknown pane pane=32
+2026-07-06T23:25:43.699817Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:25:51.179407Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T23:28:27.971426Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:28:44.395787Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T23:29:12.485233Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=34 rows=47 cols=118 scrollback_limit_bytes=10000000
+2026-07-06T23:29:12.487384Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=34 pid=1072135
+2026-07-06T23:29:12.487753Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t6"
+2026-07-06T23:29:12.487792Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t6" pane_id=34
+2026-07-06T23:29:17.498839Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:29:58.535180Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t5"
+2026-07-06T23:30:00.218379Z  INFO herdr::pane::osc: restored host terminal default colors after transient override pane=33 owner_pgid=1072017
+2026-07-06T23:30:03.538488Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:30:34.381889Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:30:36.869516Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-06T23:30:37.626600Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-06T23:31:12.769504Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=33 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T23:31:12.773531Z  INFO herdr::pane: pane session terminated pane=33 pid=1071233 signal=Hangup
+2026-07-06T23:31:16.147821Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t6"
+2026-07-06T23:31:18.179616Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=34 status="ExitStatus { code: 0, signal: None }"
+2026-07-06T23:31:18.182578Z  INFO herdr::pane: pane session terminated pane=34 pid=1072135 signal=Hangup
+2026-07-06T23:31:23.185163Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:34:11.036112Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=35 rows=47 cols=118 scrollback_limit_bytes=10000000
+2026-07-06T23:34:11.037946Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=35 pid=1073501
+2026-07-06T23:34:11.038223Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-06T23:34:11.038249Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7" pane_id=35
+2026-07-06T23:34:16.048544Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:34:21.807861Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-06T23:34:24.117815Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-06T23:34:29.119052Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:37:47.462779Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wP"
+2026-07-06T23:37:47.462853Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-06T23:37:48.206740Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-06T23:37:53.208615Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-06T23:40:07.118616Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T00:10:07.119809Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T00:40:07.120476Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T01:10:07.121760Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T01:40:07.122886Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T02:10:07.124165Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T02:40:07.125354Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T03:10:07.126931Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T03:40:07.127617Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T04:10:07.129220Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T04:40:07.130236Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T05:10:07.131701Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T05:40:07.132442Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T06:10:07.133176Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T06:40:07.133518Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T07:10:07.134705Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T07:40:07.136021Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T08:10:07.137383Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T08:28:21.725232Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T08:28:23.477228Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T08:28:25.291375Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T08:28:27.299077Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T08:28:30.008413Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T08:28:31.547766Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T08:28:36.561569Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T08:30:40.438973Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T08:30:42.127591Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T08:30:47.129702Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T08:30:51.835462Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T08:30:56.851166Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T08:33:19.275246Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T08:35:49.567378Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=36 rows=47 cols=118 scrollback_limit_bytes=10000000
+2026-07-07T08:35:49.574016Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=36 pid=1160557
+2026-07-07T08:35:49.574518Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8"
+2026-07-07T08:35:49.574552Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8" pane_id=36
+2026-07-07T08:35:54.603303Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T08:36:05.032839Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T08:36:27.382686Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T08:36:32.384214Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T08:37:27.078206Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T08:37:32.083315Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T08:37:36.211735Z  INFO herdr::pane::osc: restored host terminal default colors after transient override pane=35 owner_pgid=1160436
+2026-07-07T08:37:48.327137Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-07T08:37:49.798616Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-07T08:37:53.345983Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T08:38:32.042087Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T08:40:07.138558Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T08:41:47.825430Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T08:42:01.405507Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T08:42:19.141558Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T08:42:20.339828Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8"
+2026-07-07T08:42:25.343644Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T08:42:39.395628Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T08:42:47.577025Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T08:42:52.581878Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T08:43:38.577879Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T08:43:49.652816Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T09:03:34.138559Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T09:03:39.140679Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T09:09:02.908497Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T09:09:07.909320Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T09:09:08.607321Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T09:09:13.612909Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T09:10:07.139166Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T09:11:20.114469Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T09:11:25.116601Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T09:11:27.273611Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-07T09:11:29.737511Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-07T09:11:33.757748Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T09:11:39.991367Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T09:11:44.993777Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T09:12:25.327716Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T09:12:30.329582Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T09:16:19.192230Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8"
+2026-07-07T09:16:24.194437Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T09:17:27.003043Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T09:17:32.005812Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T09:40:07.140367Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T09:41:36.931091Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8"
+2026-07-07T09:41:41.933810Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T09:42:03.248997Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T09:42:08.251451Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T10:10:07.142039Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T10:40:07.143350Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T11:10:07.145071Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T11:40:07.147014Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T11:46:31.284272Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-07T11:46:35.043061Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T11:46:37.016725Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T11:46:42.022110Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T11:46:42.634973Z  INFO herdr::pane::osc: restored host terminal default colors after transient override pane=31 owner_pgid=1068881
+2026-07-07T11:46:42.945635Z  INFO herdr::pane: agent changed pane=31 previous_agent=Some(Claude) agent=None pgid=Some(1066313)
+2026-07-07T11:46:50.537022Z  INFO herdr::pane: agent changed pane=31 previous_agent=None agent=Some(Claude) process=claude pgid=Some(1197527)
+2026-07-07T11:47:02.018920Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T11:47:07.021430Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T11:47:23.819407Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T11:47:28.825946Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T11:49:54.537173Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8"
+2026-07-07T11:49:56.359792Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T11:49:59.327003Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=37 rows=47 cols=140 scrollback_limit_bytes=10000000
+2026-07-07T11:49:59.330708Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=37 pid=1198319
+2026-07-07T11:49:59.331147Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t9"
+2026-07-07T11:49:59.331172Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t9" pane_id=37
+2026-07-07T11:50:04.353564Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T11:52:21.454784Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T11:52:26.457027Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T11:52:28.548243Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T11:52:31.564732Z  INFO herdr::pane::osc: restored host terminal default colors after transient override pane=35 owner_pgid=1168967
+2026-07-07T12:10:07.148483Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T12:19:31.794578Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t9"
+2026-07-07T12:19:36.797706Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:19:37.215493Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8"
+2026-07-07T12:19:41.349838Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t9"
+2026-07-07T12:19:42.398721Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8"
+2026-07-07T12:19:44.308244Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t9"
+2026-07-07T12:19:45.093920Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T12:19:46.268610Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T12:19:51.273060Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:35:30.918222Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T12:37:02.029066Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T12:38:24.927680Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T12:38:29.931001Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:38:30.509087Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T12:38:32.123895Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8"
+2026-07-07T12:38:34.675158Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t9"
+2026-07-07T12:38:37.161384Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T12:38:42.165193Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:38:55.704374Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t9"
+2026-07-07T12:39:00.707652Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:40:07.149337Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T12:41:30.779106Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=38 rows=23 cols=59 scrollback_limit_bytes=10000000
+2026-07-07T12:41:30.785626Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=38 pid=1210078
+2026-07-07T12:41:35.791771Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:42:12.552921Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t9"
+2026-07-07T12:42:17.554901Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:44:31.467437Z  INFO herdr::pane::osc: restored host terminal default colors after transient override pane=37 owner_pgid=1209615
+2026-07-07T12:44:41.455803Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t9"
+2026-07-07T12:44:43.509626Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=38 status="ExitStatus { code: 0, signal: None }"
+2026-07-07T12:44:43.509996Z  INFO herdr::pane: pane session terminated pane=38 pid=1210078 signal=Hangup
+2026-07-07T12:44:45.034205Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=39 rows=23 cols=70 scrollback_limit_bytes=10000000
+2026-07-07T12:44:45.037515Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=39 pid=1210767
+2026-07-07T12:44:48.607859Z  INFO herdr::pane: agent changed pane=39 previous_agent=None agent=Some(Claude) process=claude pgid=Some(1210954)
+2026-07-07T12:44:50.039999Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:44:54.655297Z  INFO herdr::pane: agent changed pane=39 previous_agent=Some(Claude) agent=None pgid=Some(1210767)
+2026-07-07T12:45:45.207802Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=39 status="ExitStatus { code: 0, signal: None }"
+2026-07-07T12:45:45.210678Z  INFO herdr::pane: pane session terminated pane=39 pid=1210767 signal=Hangup
+2026-07-07T12:45:46.511776Z  INFO herdr::logging: pane child exited event="pane.exit" subsystem="pane" outcome="completed" pane_id=37 status="ExitStatus { code: 0, signal: None }"
+2026-07-07T12:45:46.514689Z  INFO herdr::pane: pane session terminated pane=37 pid=1198319 signal=Hangup
+2026-07-07T12:45:51.517543Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:45:52.519563Z  INFO herdr::logging: spawning pane terminal event="pane.spawn.start" subsystem="pane" outcome="started" pane_id=40 rows=47 cols=140 scrollback_limit_bytes=10000000
+2026-07-07T12:45:52.522891Z  INFO herdr::logging: pane child spawned event="pane.spawned" subsystem="pane" outcome="ok" pane_id=40 pid=1211366
+2026-07-07T12:45:52.523345Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:tA"
+2026-07-07T12:45:52.523407Z  INFO herdr::logging: tab created event="tab.create" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:tA" pane_id=40
+2026-07-07T12:45:57.545062Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:46:14.532517Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wP"
+2026-07-07T12:46:14.532595Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:tA"
+2026-07-07T12:46:15.083610Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wP"
+2026-07-07T12:46:15.083650Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:tA"
+2026-07-07T12:46:16.372009Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T12:46:21.374294Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:46:25.002183Z  INFO herdr::logging: workspace focused event="workspace.focus" subsystem="workspace" outcome="ok" workspace_id="wP"
+2026-07-07T12:46:25.002245Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t3"
+2026-07-07T12:46:30.003825Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:46:49.794405Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t7"
+2026-07-07T12:46:54.798537Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T12:46:56.144733Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:t8"
+2026-07-07T12:46:58.167828Z  INFO herdr::logging: tab focused event="tab.focus" subsystem="tab" outcome="ok" workspace_id="wP" tab_id="wP:tA"
+2026-07-07T12:47:03.179316Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/home/mrx/.config/herdr/session.json workspaces=1
+2026-07-07T13:10:07.150478Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T13:40:07.151586Z  INFO herdr::logging: checking for updates event="update.check.start" subsystem="update" outcome="started"
+2026-07-07T13:52:35.261672Z  INFO herdr::server::headless: client disconnected client_id=20
+2026-07-07T13:58:19.905751Z  INFO herdr::server::headless: client connected client_id=22 cols=191 rows=51 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-07T13:58:44.837266Z  INFO herdr::app::actions: copied double-clicked token to clipboard
+2026-07-07T13:58:46.389481Z  INFO herdr::app::actions: copied selection to clipboard
+2026-07-07T14:03:16.333354Z  INFO herdr::server::headless: client connected client_id=24 cols=79 rows=28 cell_width_px=0 cell_height_px=0 render_encoding=SemanticFrame
+2026-07-07T14:03:22.051627Z  INFO herdr::server::headless: client resize client_id=24 cols=191 rows=51 cell_width_px=0 cell_height_px=0
+2026-07-07T14:03:37.998909Z  INFO herdr::server::headless: client detach requested via keybind client_id=24
+2026-07-07T14:03:38.000777Z  INFO herdr::server::headless: client disconnected client_id=24

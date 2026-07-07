@@ -1,0 +1,10 @@
+{
+  "promptDelete": false,
+  "alwaysUpdateLinks": true,
+  "showUnsupportedFiles": true,
+  "attachmentFolderPath": "./attachments",
+  "newFileLocation": "current",
+  "showLineNumber": false,
+  "rightToLeft": false,
+  "vimMode": false
+}

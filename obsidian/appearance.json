@@ -1,0 +1,11 @@
+{
+  "enabledCssSnippets": [
+    "todo"
+  ],
+  "theme": "obsidian",
+  "cssTheme": "Obsidianite",
+  "textFontFamily": "Source Code Pro",
+  "interfaceFontFamily": "Source Code Pro",
+  "accentColor": "",
+  "baseFontSizeAction": true
+}

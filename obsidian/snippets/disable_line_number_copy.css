@@ -1,0 +1,5 @@
+/* Prevent line numbers from being copied in Obsidian */
+.cm-lineNumbers {
+  user-select: none !important;
+  pointer-events: none !important;
+}

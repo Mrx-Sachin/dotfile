@@ -1,0 +1,349 @@
+{
+  "main": {
+    "id": "7834ca6775488f89",
+    "type": "split",
+    "children": [
+      {
+        "id": "6d5227dda1f43dfa",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b438957e711c06ec",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "d2213ad831f71940",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7e8efd7e0b6a9eb",
+        "type": "tabs",
+        "dimension": 71.08050847457628,
+        "children": [
+          {
+            "id": "c30b8bd21b5d48fd",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6d0c3266aa016726",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "tag:#shortcut",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ac3ed0fa7464bbe8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      },
+      {
+        "id": "d8a22e81bbdf7510",
+        "type": "tabs",
+        "dimension": 28.91949152542373,
+        "children": [
+          {
+            "id": "82d1c2aba8c3b2ac",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": true,
+                  "showTags": true,
+                  "showAttachments": true,
+                  "hideUnresolved": true,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.3525533276613688,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 335.5086555480957
+  },
+  "right": {
+    "id": "857e011485bf2e5c",
+    "type": "split",
+    "children": [
+      {
+        "id": "756b51555afa73d4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4488baa92f237c57",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "c6e61e4a024341c8",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Untitled.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from Untitled"
+            }
+          },
+          {
+            "id": "7b3838cd8182cbbc",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "alphabetical",
+                "useHierarchy": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "090d679b1e79dc79",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Project/hips-sips/hips csv 2 las process.md",
+                "followCursor": true,
+                "showSearch": true,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of hips csv 2 las process"
+            }
+          },
+          {
+            "id": "bb3683bbe3d8c0b2",
+            "type": "leaf",
+            "state": {
+              "type": "footnotes",
+              "state": {
+                "file": "Work/image model.md"
+              },
+              "icon": "lucide-file-signature",
+              "title": "Footnotes"
+            }
+          },
+          {
+            "id": "a0acfa1291b8f698",
+            "type": "leaf",
+            "state": {
+              "type": "smart-env-status-view",
+              "state": {},
+              "icon": "gauge",
+              "title": "Smart Environment Status"
+            }
+          }
+        ],
+        "currentTab": 5
+      },
+      {
+        "id": "05e4db2a06ce142e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9b0cd31e66becdcf",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 296.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "bases:Create new base": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "workspaces:Manage workspace layouts": false,
+      "obsidian-excalidraw-plugin:Create new drawing": false,
+      "obsidian-kanban:Create new board": false,
+      "omnisearch:Omnisearch": false,
+      "obsidian-importer:Open Importer": false,
+      "media-extended:Open external media": false,
+      "smart-connections:Smart Connections: Open connections view": false,
+      "smart-connections:Toggle Footer Connections": false,
+      "smart-connections:Smart Connections: Open random connection": false
+    }
+  },
+  "floating": {
+    "id": "e34ebbae167231bb",
+    "type": "floating",
+    "children": [
+      {
+        "id": "7e00be0db89e5038",
+        "type": "window",
+        "children": [
+          {
+            "id": "3fff211169f0366b",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "b465883f294a97aa",
+                "type": "leaf",
+                "state": {
+                  "type": "webviewer",
+                  "state": {
+                    "url": "https://www.youtube.com/watch?v=7Rvl9Sl29Jk",
+                    "title": "Obsidian Smart Connections UPDATE 📝 Rediscover Notes With Obsidian AI - YouTube",
+                    "mode": "blank"
+                  },
+                  "icon": "globe-2",
+                  "title": "Obsidian Smart Connections UPDATE 📝 Rediscover Notes With Obsidian AI - YouTube"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "vertical",
+        "x": 0,
+        "y": 0,
+        "width": 1024,
+        "height": 800,
+        "maximize": false,
+        "zoom": 1.5
+      }
+    ]
+  },
+  "active": "b438957e711c06ec",
+  "lastOpenFiles": [
+    "Recreate (2)/masterprompt.md",
+    "Recreate (2)/framework/wiki/sources/README.md",
+    "Recreate (2)/framework/raw/docs/README.md",
+    "Recreate (2)/framework/raw/articles/README.md",
+    "Recreate (2)/framework/wiki/thesis.md",
+    "Recreate (2)/framework/wiki/sources",
+    "Recreate (2)/framework/wiki/index.md",
+    "Recreate (2)/framework/reports/REPORT_FRAMEWORK.md",
+    "Recreate (2)/framework/raw/docs",
+    "Recreate (2)/framework/raw/articles",
+    "Recreate (2)/framework/gap-engine/gaps.md",
+    "Recreate (2)/framework/external-refs/index.md",
+    "Recreate (2)/framework/attention/action-items.md",
+    "Recreate (2)/framework/Projects/README.md",
+    "Recreate (2)/framework/Projects/CONTEXT_TEMPLATE.md",
+    "Recreate (2)/framework/wiki",
+    "Recreate (2)/framework/reports",
+    "Recreate (2)/framework/raw",
+    "Recreate (2)/framework/log.md",
+    "Recreate (2)/framework/gap-engine",
+    "Recreate (2)/framework/external-refs",
+    "Recreate (2)/framework/attention",
+    "Recreate (2)/framework/Projects",
+    "Recreate (2)/framework/CLAUDE.md",
+    "Recreate (2)/framework/AGENTS.md",
+    "Recreate (2)/context_agent.SCHEMA.md",
+    "03_Study/Software_Engineering/Code improvment.md",
+    "02_Work/AI_Development/bedrock image model.md",
+    "2d_brain/Projects/General/notes/todo-list.md",
+    "2d_brain/Projects/General/notes/about-user-profile.md",
+    "2d_brain/Research/Story_Telling/learning-study-methods.md",
+    "2d_brain/Research/Story_Telling/index.md",
+    "2d_brain/Research/AI_ML/basic-ml.md",
+    "03_Study/Learning.md",
+    "02_Work/AI_Development/list of function that need to be added in the test.md",
+    "2d_brain/Research/Software_Engineering/code-improvement.md",
+    "03_Study/GCP/ML pipeline and TensorFlow/attachments/Untitled 3.png",
+    "02_Work/Hydrography/attachments/image.png",
+    "02_Work/Hydrography/attachments/Gaspesie_803000e_5455000n.jpg",
+    "05_Client/tetratech/attachments/image-3.png",
+    "05_Client/tetratech/attachments/image-2.png",
+    "05_Client/tetratech/attachments/image-1.png",
+    "05_Client/tetratech/attachments/image.png",
+    "Work/Untitled.canvas",
+    "attachments/today task and resources-1.png",
+    "attachments/today task and resources.png",
+    "attachments/image-5.png",
+    "Untitled.canvas"
+  ]
+}

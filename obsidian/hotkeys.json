@@ -1,0 +1,25 @@
+{
+  "workspace:edit-file-title": [
+    {
+      "modifiers": [],
+      "key": "F2"
+    }
+  ],
+  "media-extended:take-timestamp": [
+    {
+      "modifiers": [
+        "Alt"
+      ],
+      "key": "M"
+    }
+  ],
+  "media-extended:take-screenshot": [
+    {
+      "modifiers": [
+        "Meta",
+        "Shift"
+      ],
+      "key": "M"
+    }
+  ]
+}
